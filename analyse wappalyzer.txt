@@ -1,0 +1,9 @@
+https://my.devinci.fr/
+
+utilise 18 technologie 
+
+dont en Front end : 
+jQuery, jQuery UI, moment.js, DataTables, Select2, Plupload, highcharts, amCharts, Raphaël, CodeMirror, Ace, Dropzone, Fontawesome, cdnjs, Unpkg.
+
+Back end : 
+Matomo Analytics, Cloudflare.

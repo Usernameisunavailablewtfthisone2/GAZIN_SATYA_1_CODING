@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+
+    <title>GURREN LAGGAN</title>
+</head>
+
+<body>
+    <header>
+        <a href="#" class="logo">GURREN LAGGAN</a>
+
+        <nav>
+            <!--le bouton pour changer de theme black/white-->
+            <button id="bouton" class="btn" onclick="couleurMode()">Changer l'éclairage</button>
+            <!--les marques pages-->
+            <a href="#"> Home</a>
+            <a href="#histoire">Description</a>
+            <a href="#lore">Lore</a>
+            <a href="#personnage">Personnage</a>
+        </nav>
+    </header>
+    <section class="home">
+        <div class="home-img">
+            <img src="laggan_logo.png" alt="">
+        </div>
+        <!--ci-dessous les textes dans chaque section avec une id comme marque page pour chaque-->
+        <div class="home-content">
+            <h1><span>GURREN </span>LAGGAN</h1>
+            <h3 class="typing-text"></h3>
+            <p>Dans un futur lointin, l'humanité est contrainte de vivre dans des villages souterrains. A la surface
+                règne les Hommes Bêtes, des créatures conçu par Lord Génome et chargés de tuer les humains qui
+                atteignent la surface. Pour cela, ils pilotent des Gunmen, des robots géants et surpuissant.
+
+                Un jour, Simon, un garçon ayant toujours vécu dans son village souterrain, découvre un gunman qu'il
+                nomme Lagann. Grâce à lui, et avec le soutien de son frère Kamina, et de Yoko Littner, il va découvrir
+                la surface et rejoindre la rebellion contre les Hommes Bêtes.</p>
+        </div>
+    </section>
+    <!--Le plugin gsap-->
+    <section class="Horizontal">
+        <div class="container">
+            <h3 class="Horizontal__text heading-xl">
+                DO THE IMPOSSIBLE, SEE THE INVISIBLE, ROW ROW FIGHT THE POWER
+            </h3>
+        </div>
+    </section>
+    <section id="histoire">
+        <div class="home-content">
+            <h3>
+                <span>Description</span>
+            </h3>
+            <p>
+
+                GURREN LAGANN de son nom original TENGEN TOPPA GURREN LAGANN est un anime de genre mecha et action il a
+                été crée par Hiroyuki Imashi et diffusé pour la première fois le 1 avril 2007.
+                L'animé contient un song devenu populaire au japon tel que Sorairo Days par Shoko Nakagawa qui a été
+                crée pour l'opening de GURREN LAGANN, l'animé contient un total de 26 épisode dont chacun de 23 min
+            </p>
+        </div>
+        <div class>
+            <img src="logo_original_GL.webp" alt="">
+        </div>
+    </section>
+    <section id="lore">
+        <div class="home-content">
+            <h3>
+                <span>Lore</span>
+            </h3>
+            <p>
+                Cette animé regorge aussi de secret, par exemple au fil de l'histoire nous suivons kamina le "personnage
+                principal" avec son rival "viral" un homme bete, le gunmen soit mecha de viral s'apelle enkidu, qui dans
+                l'epic de gilgamesh est le rival de gilgamesh tout en etant un homme bete lui aussi enkidu a été crée
+                pour combatre gilgamesh ils était donc rivals puis sont devenu amis et a un moment du recis enkidu meurt
+                et gilgamesh part a la recherche du secret de limortalite pour ramener enkidu a la vie, comme on peut le
+                voir dans l'anime on a donc Kamina a la place de gilgamesh et viral a la place de enkidu mais dans cette
+                histoire les role sinverse car kamina finis par mourir et viral recois limmortalite par le roi spiral.
+            </p>
+        </div>
+        <div>
+            <img src="kamina_viral.webp" alt="">
+            <img src="enkidu_gilgamesh.jpg" alt="">
+        </div>
+    </section>
+    <div class="home-content" id="personnage">
+        <h3>
+            <span class="personnage">Personnage</span>
+        </h3>
+
+
+    </div>
+    <!--les swiper-->
+    <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide">
+                <h2>
+                    Simon
+                </h2>
+                <p>
+                    Simon est un excavateur de 14 ans du village souterrain de Jeeha. Un jour, il découvre un objet en
+                    forme
+                    de perceuse, qui se révèle être la clé pour activer un robot qu'il trouva plus tard. Avec l'aide de
+                    ce
+                    robot, de Kamina et de Yoko Littner, il bat un Gunman qui est entré au village. Après l'avoir
+                    détruit,
+                    ils atteignent la surface. Peureux et pas particulièrement dégourdi, Simon se ragaillardit au
+                    contact de
+                    Kamina. À noter que sa place dans leur duo est relative à celle de leur Gunman, Simon est la tête du
+                    duo. Il est capable de garder la tête froide quand l'impétuosité de Kamina les mène droit à une
+                    situation périlleuse.
+
+                </p>
+            </div>
+            <div class="swiper-slide">
+                <h2>
+                    Kamina
+                </h2>
+                <p>
+                    Kamina est un jeune homme de 17 ans du village de Jeeha qui rêve de quitter le monde souterrain et
+                    aller
+                    à la surface, qu'il a vu une fois étant enfant. Il est dévoué à ses objectifs et bon orateur,
+                    influençant tous ceux qui l'entendent. Il convainc Simon de l'aider à creuser jusqu'à la surface,
+                    mais
+                    le plan échoua et il fut jeté en prison. Il quitte le village avec Simon et Yōko après la bataille
+                    avec
+                    le Gunman qui détruisait Jeeha. Ils rencontrent beaucoup d'amis et beaucoup d'ennemis sur la surface
+                    et
+                    créent une force de résistance à l'Empire des Hommes Bêtes, la Brigade Gurren ; Kamina en devient le
+                    premier chef. Son caractère est bouillant et il a souvent à écouter ses tripes plutôt que la raison
+                    comme il se devrait. Il porte en Simon une confiance remarquable, mais il sait également quand le
+                    pousser de l'avant si la peur l'envahit.
+                </p>
+            </div>
+            <div class="swiper-slide">
+                <h2>
+                    King Kittan
+                </h2>
+                <p>
+                    King Kittan est un personnage de l’anime Tengen Toppa Gurren Lagann et le chef des Black Siblings.
+                    Au début, il apparaît comme un leader fier et impulsif qui aime se montrer fort devant les autres,
+                    mais il est aussi très protecteur envers sa famille et ses alliés. En rejoignant le groupe de Simon,
+                    il devient un combattant courageux dans la lutte pour libérer l’humanité. Au fil de l’histoire, il
+                    gagne en maturité et en sens du sacrifice, jusqu’à accomplir un acte héroïque pour sauver ses
+                    compagnons, ce qui fait de lui l’un des personnages les plus marquants et émouvants de la série.
+                </p>
+            </div>
+        </div>
+        <div class="swiper-pagination"></div>
+    </div>
+    <div>
+        <!-- Boutton et barre de recherche de l'API-->
+        <div class="search-wrapper">
+            <input type="text" id="anime-query" placeholder="Rechercher un anime..."
+                onkeydown="if(event.key==='Enter') searchAnime()" />
+            <button onclick="searchAnime()">Rechercher</button>
+        </div>
+        <!-- Zone de résultats -->
+        <div id="anime-status"></div>
+        <div id="anime-results"></div>
+    </div>
+    <!--les liens pour le main.js et les bibliotheque gsap et swiper-->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/SplitText.min.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,329 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600&display=swap');
+/*css appliqué à toute la page*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: none;
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+}
+
+/*taille des écritures*/
+html {
+    font-size: 62.5%;
+}
+/*fond de la page*/
+body {
+    width: 100%;
+    height: 100vh;
+    overflow-x: hidden;
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+}
+/*bordure du haut de la page contenant marque page et bouton couleur*/
+header {
+    margin-top: 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 1rem 9%;
+    background-color: transparent;
+    filter: drop-shadow(10px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+/*logo gurren lagann en haut à gauche*/
+.logo {
+    font-size: 3rem;
+    color: #b74b4b;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+/*lorsque l'on passe sa souris au dessus du logo "gurren lagann"*/
+.logo:hover {
+    transform: scale(1.1);
+}
+/*marque pages*/
+nav a {
+    font-size: 1.8rem;
+    color: rgb(255, 255, 255);
+    margin-left: 4rem;
+    font-weight: 500;
+    transition: 0.3s ease;
+    border-bottom: 3px solid transparent;
+}
+/*interaction marque page lorsque curseur passe au dessus*/
+nav a:hover,
+nav a.active {
+    color: #b74b4b;
+    border-bottom: 3px solid #b74b4b;
+}
+
+
+/* pour que les section soit espacé*/
+section {
+    min-height: 100vh;
+    padding: 5rem 9% 5rem;
+}
+/*pour centret l'accueil*/
+.home {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    background-color: rgb(0, 0, 0);
+}
+/*contenu de l'accueil, taille ecriture du gurren lagann titre*/
+.home .home-content h1 {
+    font-size: 6rem;
+    font-weight: 700;
+    line-height: 1.3;
+}
+/*fonction span dans le html pour qi appliquer quelquepart rend le texte rouge*/
+span {
+    color: #b74b4b;
+}
+/*titre plus petit*/
+.home-content h3 {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+/*texte*/
+.home-content p {
+    font-size: 1.6rem;
+}
+
+
+/*pour le big logo gurren lagann à l'accueil*/
+.home-img img {
+    position: relative;
+    width: 32vw;
+    border-radius: 50%;
+    box-shadow: 0 0 25px solid #b74b4b;
+    cursor: pointer;
+    transition: 0.2s linear;
+}
+
+
+
+/*bouton changer de couleur*/
+.btn {
+    display: inline-block;
+    padding: 1rem 2.8rem;
+    background-color: black;
+    border-radius: 4rem;
+    font-size: 1.6rem;
+    color: #b74b4b;
+    letter-spacing: 0.3rem;
+    font-weight: 600;
+    border: 2px solid #b74b4b;
+    transition: 0.3s ease;
+    cursor: pointer;
+    animation: pulseEnergy 3s infinite;
+}
+/*bouton animation survole*/
+.btn:hover {
+    transform: scale3d(1.03);
+    background-color: #b74b4b;
+    color: black;
+    box-shadow: 0 0 25px #b74b4b;
+}
+
+
+/*pour changer de couleur dans le js*/
+.dark-mode {
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+}
+/*spécialement pour le dark mode des marque page pour rajouter une bordure noir*/
+nav a.dark-mode {
+    color: black;
+    /* texte noir */
+    border-bottom: 3px solid black;
+    /* soulignement noir */
+}
+
+/*les swiper*/
+.swiper {
+    width: 80%;
+    height: 300px;
+    border-radius: 5%;
+}
+
+.swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+/*animation du titre gurren lagann*/
+@keyframes fadeSlide {
+    0%{
+        opacity:0;
+        transform: translateY(-50px);
+    }
+    100%{
+        opacity:1;
+        transform: translateY(0);
+    }
+}
+
+.home-content h1{
+    animation: fadeSlide 1.5s ease forwards;
+}
+/*float du logo gurren lagann*/
+@keyframes float {
+    0%{
+        transform: translateY(0px);
+    }
+    50%{
+        transform: translateY(-15px);
+    }
+    100%{
+        transform: translateY(0px);
+    }
+}
+
+.home-img img{
+    animation: float 4s ease-in-out infinite;
+}
+/*animation luciole du logo titre*/
+@keyframes glow {
+    0%{
+        text-shadow: 0 0 5px #b74b4b;
+    }
+    50%{
+        text-shadow: 0 0 20px #b74b4b, 0 0 30px #b74b4b;
+    }
+    100%{
+        text-shadow: 0 0 5px #b74b4b;
+    }
+}
+
+.logo{
+    animation: glow 3s infinite;
+}
+/*apparition texte*/
+@keyframes fadeInSection {
+    from{
+        opacity:0;
+        transform: translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform: translateY(0);
+    }
+}
+
+section{
+    animation: fadeInSection 1.5s ease;
+}
+/*animation écriture*/
+@keyframes typing {
+    from { width: 0 }
+    to { width: 100% }
+}
+
+@keyframes blink {
+    50% { border-color: transparent }
+}
+
+.typing-text{
+    width: 0;
+    overflow: hidden;
+    border-right: 3px solid white;
+    white-space: nowrap;
+    animation:
+        typing 4s steps(30,end) forwards,
+        blink 0.7s infinite;
+}
+/*anmation bouton couleur black/white*/
+@keyframes pulseEnergy {
+    0%{
+        box-shadow: 0 0 5px #b74b4b;
+        transform: scale(1);
+    }
+    50%{
+        box-shadow: 0 0 20px #b74b4b, 0 0 40px #b74b4b;
+        transform: scale(1.05);
+    }
+    100%{
+        box-shadow: 0 0 5px #b74b4b;
+        transform: scale(1);
+    }
+}
+
+
+/*animation gsap*/
+.Horizontal {
+  overflow: hidden;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.Horizontal__text {
+  display: flex;
+  width: max-content;
+  white-space: nowrap;
+  gap: 4vw;
+  padding-left: 100vw;
+}
+
+.heading-xl {
+  font-size: clamp(2rem, 10vw, 12rem);
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+/*barre de recherche API*/
+.search-wrapper {
+  display: flex;
+  margin: 40px;
+  gap: 0;
+  max-width: 560px;
+  border: 1.5px solid #111;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fff;
+}
+.search-wrapper input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 12px 16px;
+  font-size: 14px;
+  background: transparent;
+  color: #111;
+}
+.search-wrapper input::placeholder {
+  color: #999;
+}
+.search-wrapper button {
+  background: #111;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  letter-spacing: 0.02em;
+  transition: background 0.15s;
+}
+.search-wrapper button:hover  { background: #333; }
+.search-wrapper button:active { background: #000; }
